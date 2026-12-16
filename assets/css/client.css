@@ -1,0 +1,7 @@
+.client-rsvp{margin:36px auto 0;text-align:center;line-height:1.9;color:#3b312b}
+.client-rsvp-title{letter-spacing:.35em;font-size:13px;color:#8a6d45;margin-bottom:8px}
+.client-rsvp a{display:block;width:max-content;margin:6px auto 0;letter-spacing:.08em;text-decoration:underline;text-underline-offset:4px}
+/* Keep the couple's faces in frame on wide screens. */
+@media (min-width:768px){#app img.rs-kenburns{object-position:50% 22%!important}}
+/* The C and A flourishes hang lower than the demo letters. */
+#app .rs-monogram{margin-bottom:28px}
