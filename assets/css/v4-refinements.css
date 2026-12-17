@@ -25,7 +25,7 @@
 .t049 input::placeholder,.t049 textarea::placeholder { color:#817467; opacity:1; }
 .t049 .rs-choice:has(input:checked) { background:#6b765d; border-color:#6b765d; color:#fff; }
 .rs-closing,.rs-closing[data-m],.rs-closing [data-m] { opacity:1!important; transform:none!important; filter:none!important; }
-.rs-closing { background-image:url(../images/closing-v2.webp); background-size:cover; background-position:50% 50%; }
+.rs-closing { background-image:url(../images/closing-v3.webp); background-size:cover; background-position:50% 50%; }
 #rsvpBox, section:has(#rsvpBox), div:has(> #rsvpBox), [data-section="rsvp"], .rsvp-section { display: none !important; }
 
 /* ==========================================================================

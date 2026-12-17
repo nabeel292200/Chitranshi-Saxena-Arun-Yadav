@@ -16,8 +16,8 @@
 .v5-opening-active .v3-opening-cue{display:none}
 
 /* ---------- Simple readable fonts ---------- */
-#content p.zt-simple-names{font-family:var(--ff-cormorant),Georgia,serif!important;font-size:1.9rem;font-weight:600;letter-spacing:.03em;line-height:1.2}
-#closing figcaption p{font-family:var(--ff-cormorant),Georgia,serif!important;font-size:1.5rem;font-weight:600;letter-spacing:.03em;line-height:1.3}
+#content p.zt-simple-names{font-family:var(--ff-readable)!important;font-size:1.9rem;font-weight:600;letter-spacing:.03em;line-height:1.2}
+#closing figcaption p{font-family:var(--ff-readable)!important;font-size:1.5rem;font-weight:600;letter-spacing:.03em;line-height:1.3}
 
 /* ---------- Meet the Couple ---------- */
 .zt-meet{background:#faf6f0;padding:72px 24px 40px;text-align:center;font-family:var(--ff-cormorant),Georgia,serif;color:#2c2420}
@@ -32,3 +32,8 @@
 .zt-role{margin:26px 0 0;font-size:.7rem;letter-spacing:.32em;text-transform:uppercase;color:#b08d57}
 .zt-name{margin:8px 0 0;font-size:2.2rem;font-weight:500;line-height:1.2}
 .zt-parents{margin:18px auto 0;width:max-content;max-width:100%;padding:13px 20px;background:#f4eee4;border-left:3px solid #c2a36b;border-radius:4px;font-size:1.02rem;line-height:1.5;color:#4a3f37;text-align:left}
+
+/* ---------- Readable fonts everywhere the script font was used ---------- */
+#app .font-blosta-script,#app .font-pinyon,#app .font-imperial,#app .font-citadel,#app .font-new-icon,#app .font-hello-paris,#app .font-dream-avenue,#app .font-fulgate{font-family:var(--ff-readable)!important;font-weight:600;letter-spacing:.01em}
+#app .font-cormorant,.zt-opening,.zt-meet{font-family:var(--ff-readable)!important}
+.zt-meet-title,.zt-name{font-weight:600}

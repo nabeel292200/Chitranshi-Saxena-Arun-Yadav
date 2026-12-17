@@ -113,7 +113,7 @@ window.ROSERAIE_CONFIG = {
     "line": "We will wait for you with love"
   },
   "music": {
-    "src": "./assets/audio/music.mp3",
+    "src": "./assets/audio/jashn-e-bahara.mp3",
     "play": "Play",
     "mute": "Mute",
     "playAria": "Play background music",
@@ -123,9 +123,9 @@ window.ROSERAIE_CONFIG = {
     "coverVideo": "./assets/video/opening-v3.mp4",
     "coverPoster": "./assets/images/opening-poster-v3.webp",
     "hero": "./assets/images/hero-v2.webp",
-    "collageTop": "./assets/images/collage-top-v2.webp",
-    "collageBottom": "./assets/images/collage-bottom-v2.webp",
-    "closing": "./assets/images/closing-v2.webp",
+    "collageTop": "./assets/images/collage-top-v3.webp",
+    "collageBottom": "./assets/images/collage-bottom-v3.webp",
+    "closing": "./assets/images/closing-v3.webp",
     "ornament": "./assets/images/ornament-v2.webp"
   }
 };
