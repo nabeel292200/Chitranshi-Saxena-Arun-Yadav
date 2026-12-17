@@ -16,7 +16,7 @@ window.ROSERAIE_CONFIG = {
     "eyebrow": "Wedding Celebration Invitation"
   },
   "invitation": {
-    "message": "With great joy,\nMr. Sanyog & Mrs. Rashmi Saxena and Mr. Kishor & Mrs. Damyanti Yadav\njoyfully invite you to the Wedding Celebration of\ntheir beloved children"
+    "message": "With gods blessing and great joy,\nMr. Sanyog & Mrs. Rashmi Saxena and Mr. Kishor & Mrs. Damyanti Yadav\njoyfully invite you to the Wedding Celebration of\ntheir beloved children"
   },
   "timeline": {
     "heading": "Celebrations",
@@ -40,17 +40,17 @@ window.ROSERAIE_CONFIG = {
     "mapLabel": "View location",
     "items": [
       {
-        "title": "Wedding · 21 Feb",
-        "name": "Vegas Hall, Club Babylon",
-        "address": "Science City, Ahmedabad",
-        "mapHref": "https://www.google.com/maps/search/?api=1&query=Club%20Babylon%2C%20Science%20City%2C%20Ahmedabad",
-        "image": "./assets/images/venue-v2.webp"
-      },
-      {
         "title": "Haldi & Sangeet · 18 Feb",
         "name": "Hotel Shah Imperial",
         "address": "Gwalior, Madhya Pradesh",
         "mapHref": "https://www.google.com/maps/search/?api=1&query=Hotel%20Shah%20Imperial%2C%20Gwalior",
+        "image": "./assets/images/venue-v2.webp"
+      },
+      {
+        "title": "Wedding · 21 Feb",
+        "name": "Vegas Hall, Club Babylon",
+        "address": "Science City, Ahmedabad",
+        "mapHref": "https://www.google.com/maps/search/?api=1&query=Club%20Babylon%2C%20Science%20City%2C%20Ahmedabad",
         "image": "./assets/images/venue-v2.webp"
       }
     ]
@@ -61,7 +61,7 @@ window.ROSERAIE_CONFIG = {
     "kicker": "The Wedding Celebration of Chitranshi & Arun",
     "day": "Sunday",
     "date": "21 February 2027",
-    "time": "10:30 AM · Vegas Hall, Club Babylon",
+    "time": "10:30 AM · Club Babylon, Ahmedabad, Gujarat",
     "calendar": "Add to calendar",
     "startIso": "2027-02-21T10:30:00+05:30",
     "endIso": "2027-02-21T14:00:00+05:30"
