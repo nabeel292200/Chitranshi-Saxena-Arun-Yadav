@@ -37,3 +37,18 @@
 #app .font-blosta-script,#app .font-pinyon,#app .font-imperial,#app .font-citadel,#app .font-new-icon,#app .font-hello-paris,#app .font-dream-avenue,#app .font-fulgate{font-family:var(--ff-readable)!important;font-weight:600;letter-spacing:.01em}
 #app .font-cormorant,.zt-opening,.zt-meet{font-family:var(--ff-readable)!important}
 .zt-meet-title,.zt-name{font-weight:600}
+
+/* ---------- Hindi opening card ---------- */
+.zt-opening[lang="hi"]{font-family:"Tiro Devanagari Hindi","Noto Serif Devanagari","Mangal","Kohinoor Devanagari",serif!important}
+.zt-opening[lang="hi"] .zt-op-title{letter-spacing:0;line-height:1.4}
+.zt-opening[lang="hi"] .zt-op-verse{line-height:1.9}
+
+/* ---------- Closing page photo gallery ---------- */
+#closing{padding-bottom:5rem}
+.zt-gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:19rem;margin:44px auto 0}
+.zt-g{margin:0;background:#fff;padding:6px;box-shadow:0 14px 28px -14px rgba(44,36,32,.45),0 1px 4px rgba(44,36,32,.08)}
+.zt-g img{display:block;width:100%;height:100%;object-fit:cover}
+.zt-g0,.zt-g1{grid-column:1 / -1}
+.zt-g0 img,.zt-g1 img{aspect-ratio:3/2}
+.zt-g2 img,.zt-g3 img{aspect-ratio:3/4;object-position:50% 30%}
+.zt-g0{transform:rotate(-1.5deg)}.zt-g1{transform:rotate(1.2deg)}.zt-g2{transform:rotate(-1deg)}.zt-g3{transform:rotate(1.5deg)}

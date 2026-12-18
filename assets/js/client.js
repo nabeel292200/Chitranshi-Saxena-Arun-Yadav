@@ -14,8 +14,9 @@
     const box = document.createElement('div');
     box.className = 'zt-opening';
     box.setAttribute('aria-hidden', 'true');
-    box.innerHTML = '<p class="zt-op-title">Shree Ganeshaya Namah</p><span class="zt-op-rule"></span>'
-      + '<p class="zt-op-verse">Vakratunda Mahakaya<br>Suryakoti Samaprabha<br>Nirvighnam Kuru Me Deva<br>Sarvakaryeshu Sarvada</p>';
+    box.innerHTML = '<p class="zt-op-title">श्री गणेशाय नमः</p><span class="zt-op-rule"></span>'
+      + '<p class="zt-op-verse">वक्रतुण्ड महाकाय<br>सूर्यकोटि समप्रभ<br>निर्विघ्नं कुरु मे देव<br>सर्वकार्येषु सर्वदा</p>';
+    box.lang = 'hi';
     card.append(box);
 
     let released = false;
@@ -60,6 +61,29 @@
     });
   };
 
+  /* ---------- Remove the photos-only (collage) page ---------- */
+  const dropCollage = () => {
+    document.querySelectorAll('#content section').forEach((s) => {
+      if (s.querySelector('img[src*="collage"]') && !s.querySelector('p,h1,h2,h3,a')) s.remove();
+    });
+  };
+
+  /* ---------- Closing page: every couple photo + completed sentence ---------- */
+  const GALLERY = [
+    './assets/images/collage-top-v3.webp',
+    './assets/images/collage-bottom-v3.webp',
+    './assets/images/meet-bride.webp',
+    './assets/images/meet-groom.webp',
+  ];
+  const addGallery = () => {
+    const sec = document.getElementById('closing');
+    if (!sec || sec.querySelector('.zt-gallery')) return;
+    const g = document.createElement('div');
+    g.className = 'zt-gallery';
+    g.innerHTML = GALLERY.map((src, i) => '<figure class="zt-g zt-g' + i + '"><img src="' + src + '" alt="" loading="lazy"></figure>').join('');
+    sec.append(g);
+  };
+
   /* ---------- Simple, readable fonts for the names under the invitation text ---------- */
   const simplifyNames = () => {
     document.querySelectorAll('#content p.font-blosta-script').forEach((p) => {
@@ -92,7 +116,7 @@
     p.after(box);
   };
 
-  const run = () => { setupOpening(); addMeet(); dropAttire(); simplifyNames(); song(); addRsvp(); };
+  const run = () => { setupOpening(); addMeet(); dropAttire(); dropCollage(); addGallery(); simplifyNames(); song(); addRsvp(); };
   run();
   new MutationObserver(run).observe(app, { childList: true, subtree: true });
 })();
