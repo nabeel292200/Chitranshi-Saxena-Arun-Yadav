@@ -68,22 +68,6 @@
     });
   };
 
-  /* ---------- Closing page: every couple photo + completed sentence ---------- */
-  const GALLERY = [
-    './assets/images/collage-top-v3.webp',
-    './assets/images/closing-v3.webp',
-    './assets/images/meet-bride.webp',
-    './assets/images/meet-groom.webp',
-  ];
-  const addGallery = () => {
-    const sec = document.getElementById('closing');
-    if (!sec || sec.querySelector('.zt-gallery')) return;
-    const g = document.createElement('div');
-    g.className = 'zt-gallery';
-    g.innerHTML = GALLERY.map((src, i) => '<figure class="zt-g zt-g' + i + '"><img src="' + src + '" alt="" loading="lazy"></figure>').join('');
-    sec.append(g);
-  };
-
   /* ---------- Simple, readable fonts for the names under the invitation text ---------- */
   const simplifyNames = () => {
     document.querySelectorAll('#content p.font-blosta-script').forEach((p) => {
@@ -116,7 +100,7 @@
     p.after(box);
   };
 
-  const run = () => { setupOpening(); addMeet(); dropAttire(); dropCollage(); addGallery(); simplifyNames(); song(); addRsvp(); };
+  const run = () => { setupOpening(); addMeet(); dropAttire(); dropCollage(); simplifyNames(); song(); addRsvp(); };
   run();
   new MutationObserver(run).observe(app, { childList: true, subtree: true });
 })();
