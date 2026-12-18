@@ -110,7 +110,7 @@ window.ROSERAIE_CONFIG = {
     "endpoint": ""
   },
   "closing": {
-    "line": "We will wait for you with love."
+    "line": "We will wait for you with love!"
   },
   "music": {
     "src": "./assets/audio/jashn-e-bahara.mp3",
@@ -125,7 +125,7 @@ window.ROSERAIE_CONFIG = {
     "hero": "./assets/images/hero-v2.webp",
     "collageTop": "./assets/images/collage-top-v3.webp",
     "collageBottom": "./assets/images/collage-bottom-v3.webp",
-    "closing": "./assets/images/closing-v3.webp",
+    "closing": "./assets/images/collage-bottom-v3.webp",
     "ornament": "./assets/images/ornament-v2.webp"
   }
 };

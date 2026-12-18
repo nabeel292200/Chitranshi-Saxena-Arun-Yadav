@@ -15,7 +15,7 @@
     box.className = 'zt-opening';
     box.setAttribute('aria-hidden', 'true');
     box.innerHTML = '<p class="zt-op-title">श्री गणेशाय नमः</p><span class="zt-op-rule"></span>'
-      + '<p class="zt-op-verse">वक्रतुण्ड महाकाय<br>सूर्यकोटि समप्रभ<br>निर्विघ्नं कुरु मे देव<br>सर्वकार्येषु सर्वदा</p>';
+      + '<p class="zt-op-verse">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।<br>निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥</p>';
     box.lang = 'hi';
     card.append(box);
 
@@ -71,7 +71,7 @@
   /* ---------- Closing page: every couple photo + completed sentence ---------- */
   const GALLERY = [
     './assets/images/collage-top-v3.webp',
-    './assets/images/collage-bottom-v3.webp',
+    './assets/images/closing-v3.webp',
     './assets/images/meet-bride.webp',
     './assets/images/meet-groom.webp',
   ];
