@@ -47,6 +47,21 @@
 .zt-opening[lang="hi"] .zt-op-title{color:#2f5d3a}
 .zt-opening[lang="hi"] .zt-op-verse{color:#2f5d3a;font-weight:600}
 
-/* Closing slide: show the whole photo, uncropped. */
-#closing figure>div.relative{aspect-ratio:3/2!important}
-#closing #closingImg{height:100%!important;transform:none!important;object-fit:contain!important}
+/* Closing slide: text only, no photo. */
+#closing{padding:72px 24px 88px!important;text-align:center}
+#closing .zt-closing-line{font-family:var(--ff-readable);font-size:clamp(1.8rem,7.6vw,2.6rem);font-weight:600;line-height:1.35;letter-spacing:.01em;color:#2c2420;max-width:16em;margin:0 auto;text-wrap:balance}
+
+/* Hero: show the whole photo, uncropped, over a soft blurred copy of itself. */
+#app .rs-hero-photo::before{content:"";position:absolute;inset:-40px;background:url(../images/hero-v3.webp) center/cover;filter:blur(24px)}
+#app .rs-hero-photo img.rs-kenburns{object-fit:contain!important;object-position:50% 50%!important;animation:none!important}
+
+/* Meet the Couple: frame follows each photo, so nothing is cropped. */
+.zt-photo{aspect-ratio:auto}
+.zt-photo img{height:auto}
+/* Photo is 2:3, so its height is min(100svh,150vw). Names sit above the couple's heads; photo edges fade out. */
+#app .rs-hero{--ph:min(100svh,150vw);--pw:min(100vw,66.667svh)}
+#app .rs-hero-photo img.rs-kenburns{inset:auto!important;left:calc(50% - var(--pw)/2)!important;top:calc(50% - var(--ph)/2)!important;width:var(--pw)!important;height:var(--ph)!important;max-width:none}
+#app .rs-hero .rs-names{translate:0 calc(var(--ph)*-.18 - 72px)}
+#app .rs-hero .rs-names p{font-size:clamp(2.6rem,12vw,3.1rem)}
+@media (max-aspect-ratio:2/3){#app .rs-hero-photo img.rs-kenburns{-webkit-mask-image:linear-gradient(transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(transparent,#000 10%,#000 90%,transparent)}}
+@media (min-aspect-ratio:2/3){#app .rs-hero-photo img.rs-kenburns{-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}}

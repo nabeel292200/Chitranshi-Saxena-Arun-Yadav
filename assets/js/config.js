@@ -44,14 +44,14 @@ window.ROSERAIE_CONFIG = {
         "name": "Hotel Shah Imperial",
         "address": "Gwalior, Madhya Pradesh",
         "mapHref": "https://www.google.com/maps/search/?api=1&query=Hotel%20Shah%20Imperial%2C%20Gwalior",
-        "image": "./assets/images/venue-haldi.webp"
+        "image": "./assets/images/venue-haldi-v2.webp"
       },
       {
         "title": "Wedding · 21 Feb",
         "name": "Vegas Hall, Club Babylon",
         "address": "Science City, Ahmedabad",
         "mapHref": "https://www.google.com/maps/search/?api=1&query=Club%20Babylon%2C%20Science%20City%2C%20Ahmedabad",
-        "image": "./assets/images/venue-wedding.webp"
+        "image": "./assets/images/venue-wedding-v2.webp"
       }
     ]
   },
@@ -122,7 +122,7 @@ window.ROSERAIE_CONFIG = {
   "media": {
     "coverVideo": "./assets/video/opening-v3.mp4",
     "coverPoster": "./assets/images/opening-poster-v3.webp",
-    "hero": "./assets/images/hero-v2.webp",
+    "hero": "./assets/images/hero-v3.webp",
     "collageTop": "./assets/images/collage-top-v3.webp",
     "collageBottom": "./assets/images/collage-bottom-v3.webp",
     "closing": "./assets/images/collage-bottom-v3.webp",

@@ -68,6 +68,16 @@
     });
   };
 
+  /* ---------- Last slide: only the closing line, no photo ---------- */
+  const textClosing = () => {
+    const card = document.querySelector('#closing .rs-closing');
+    if (!card) return;
+    const p = document.createElement('p');
+    p.className = 'zt-closing-line';
+    p.textContent = cfg.closing.line;
+    card.replaceWith(p);
+  };
+
   /* ---------- Simple, readable fonts for the names under the invitation text ---------- */
   const simplifyNames = () => {
     document.querySelectorAll('#content p.font-blosta-script').forEach((p) => {
@@ -100,7 +110,7 @@
     p.after(box);
   };
 
-  const run = () => { setupOpening(); addMeet(); dropAttire(); dropCollage(); simplifyNames(); song(); addRsvp(); };
+  const run = () => { setupOpening(); addMeet(); dropAttire(); dropCollage(); textClosing(); simplifyNames(); song(); addRsvp(); };
   run();
   new MutationObserver(run).observe(app, { childList: true, subtree: true });
 })();
