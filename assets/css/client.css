@@ -65,3 +65,15 @@
 #app .rs-hero .rs-names p{font-size:clamp(2.6rem,12vw,3.1rem)}
 @media (max-aspect-ratio:2/3){#app .rs-hero-photo img.rs-kenburns{-webkit-mask-image:linear-gradient(transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(transparent,#000 10%,#000 90%,transparent)}}
 @media (min-aspect-ratio:2/3){#app .rs-hero-photo img.rs-kenburns{-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}}
+
+/* ---------- Hero: scroll-down arrow ---------- */
+.zt-down{position:absolute;left:50%;bottom:22px;z-index:20;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:2px;background:rgba(36,29,25,.45);color:#fff;border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:8px 14px 4px;font:600 10px/1 system-ui,sans-serif;letter-spacing:.28em;text-transform:uppercase;cursor:pointer;backdrop-filter:blur(4px);transition:opacity .4s}
+.zt-down.off{opacity:0;pointer-events:none}
+.zt-down svg{animation:zt-bounce 1.6s ease-in-out infinite}
+@keyframes zt-bounce{0%,100%{transform:translateY(-2px)}50%{transform:translateY(5px)}}
+/* ---------- Closing: couple photo ---------- */
+.zt-couple{margin:0 auto 34px;max-width:min(20rem,80%);padding:9px;background:#fff;box-shadow:0 18px 38px -14px rgba(44,36,32,.35)}
+.zt-couple img{display:block;width:100%;height:auto}
+.zt-down{bottom:10px;padding:5px 12px 3px}
+.zt-down span{display:none}
+.zt-down svg{width:22px;height:22px}

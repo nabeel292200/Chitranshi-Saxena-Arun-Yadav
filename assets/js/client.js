@@ -110,7 +110,48 @@
     p.after(box);
   };
 
-  const run = () => { setupOpening(); addMeet(); dropAttire(); dropCollage(); textClosing(); simplifyNames(); song(); addRsvp(); };
+  /* ---------- Scroll-down arrow on the hero slide ---------- */
+  const addArrow = () => {
+    const hero = document.querySelector('#app .rs-hero');
+    if (!hero || hero.querySelector('.zt-down')) return;
+    if (getComputedStyle(hero).position === 'static') hero.style.position = 'relative';
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'zt-down';
+    b.setAttribute('aria-label', 'Scroll down');
+    b.innerHTML = '<span>Scroll</span><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>';
+    b.addEventListener('click', () => {
+      const next = hero.nextElementSibling;
+      window.scrollTo({ top: next ? next.getBoundingClientRect().top + window.scrollY : window.scrollY + innerHeight, behavior: 'smooth' });
+    });
+    hero.append(b);
+    const hide = () => b.classList.toggle('off', window.scrollY > 80);
+    addEventListener('scroll', hide, { passive: true });
+  };
+
+  /* ---------- Closing slide: couple photo above the line (once the file is added) ---------- */
+  const COUPLE = './assets/images/couple-closing.webp';
+  let coupleOk = null;
+  const addCouple = () => {
+    const line = document.querySelector('#closing .zt-closing-line');
+    if (!line || line.previousElementSibling?.classList.contains('zt-couple')) return;
+    if (coupleOk === false) return;
+    const place = () => {
+      if (line.previousElementSibling?.classList.contains('zt-couple')) return;
+      const f = document.createElement('figure');
+      f.className = 'zt-couple';
+      f.innerHTML = '<img src="' + COUPLE + '" alt="Chitranshi &amp; Arun">';
+      line.before(f);
+    };
+    if (coupleOk) return place();
+    coupleOk = null;
+    const im = new Image();
+    im.onload = () => { coupleOk = true; place(); };
+    im.onerror = () => { coupleOk = false; };
+    im.src = COUPLE;
+  };
+
+  const run = () => { addArrow(); addCouple(); setupOpening(); addMeet(); dropAttire(); dropCollage(); textClosing(); simplifyNames(); song(); addRsvp(); };
   run();
   new MutationObserver(run).observe(app, { childList: true, subtree: true });
 })();
