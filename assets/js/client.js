@@ -129,8 +129,8 @@
     addEventListener('scroll', hide, { passive: true });
   };
 
-  /* ---------- Closing slide: couple photo above the line (once the file is added) ---------- */
-  const COUPLE = './assets/images/couple-closing.webp';
+  /* ---------- Closing slide: couple photo above the line (red-saree photo) ---------- */
+  const COUPLE = './assets/images/collage-bottom-v3.webp';
   let coupleOk = null;
   const addCouple = () => {
     const line = document.querySelector('#closing .zt-closing-line');
