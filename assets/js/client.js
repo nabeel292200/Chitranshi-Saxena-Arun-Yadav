@@ -35,8 +35,8 @@
 
   /* ---------- Meet the Couple ---------- */
   const people = [
-    { role: 'The Groom', name: 'Arun', parents: 'Son of Mr Kishor and Mrs Damyanti', img: './assets/images/meet-groom.webp', alt: 'Arun', pos: '50% 88%' },
-    { role: 'The Bride', name: 'Chitranshi', parents: 'Daughter of Mr Sanyog and Mrs Rashmi', img: './assets/images/meet-bride.webp', alt: 'Chitranshi', pos: '50% 45%' },
+    { role: 'The Groom', name: 'Arun', parents: 'Son of Mr. Kishor and Mrs. Damyanti', img: './assets/images/meet-groom.webp', alt: 'Arun', pos: '50% 88%' },
+    { role: 'The Bride', name: 'Chitranshi', parents: 'Daughter of Mr. Sanyog and Mrs. Rashmi', img: './assets/images/meet-bride.webp', alt: 'Chitranshi', pos: '50% 45%' },
   ];
   const addMeet = () => {
     if (document.querySelector('.zt-meet')) return;

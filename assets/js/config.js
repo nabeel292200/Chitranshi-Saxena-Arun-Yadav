@@ -16,7 +16,7 @@ window.ROSERAIE_CONFIG = {
     "eyebrow": "Wedding Celebration Invitation"
   },
   "invitation": {
-    "message": "With gods blessing and great joy,\nMr. Sanyog & Mrs. Rashmi Saxena and Mr. Kishor & Mrs. Damyanti Yadav\njoyfully invite you to the Wedding Celebration of\ntheir beloved children"
+    "message": "With God's blessing and great joy,\nMr. Sanyog & Mrs. Rashmi Saxena and Mr.\u00a0Kishor\u00a0&\u00a0Mrs.\u00a0Damyanti\u00a0Yadav\njoyfully invite you to the Wedding Celebration of\ntheir beloved children"
   },
   "timeline": {
     "heading": "Celebrations",
@@ -110,7 +110,7 @@ window.ROSERAIE_CONFIG = {
     "endpoint": ""
   },
   "closing": {
-    "line": "We will wait for you with love!"
+    "line": "We look forward to celebrating with you!"
   },
   "music": {
     "src": "./assets/audio/jashn-e-bahara.mp3",
